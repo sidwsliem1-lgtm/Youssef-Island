@@ -1,5 +1,5 @@
 // Change this one value when a new YOUSSEF-ISLAND release is published.
-const DOWNLOAD_URL = 'https://github.com/sidwsliem1-lgtm/Youssef-Island-Versions/releases/download/v2.1.0/Youssef-Island-Setup-2.1.0.exe';
+const DOWNLOAD_URL = 'https://github.com/sidwsliem1-lgtm/Youssef-Island-Versions/releases/download/v2.1.1/Youssef-Island-Setup-2.1.1.exe';
 
 const modes = {
   home: {name:'المساحة الرئيسية', icon:'☾', topTitle:'الطقس الآن', topText:'24° · سماء صافية', bottomTitle:'جلسة تركيز', bottomText:'25 دقيقة متبقية', hint:'هذه هي الجزيرة عندما لا تحتاج إلا للحضور.', note:'تظهر الجزيرة عند الحاجة، وتنسحب عندما تنتهي اللحظة.'},
